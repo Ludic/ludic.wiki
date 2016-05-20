@@ -8,8 +8,8 @@ UML
   digraph G {
     aize ="4,4";
     main [shape=box];
-    main -> parse [weight=8];
-    parse -> execute;
+    main -> BaseApp [weight=8];
+    BaseApp -> execute;
     main -> init [style=dotted];
     main -> cleanup;
     execute -> { make_string; printf};
