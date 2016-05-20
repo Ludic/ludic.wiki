@@ -6,7 +6,7 @@
 ## Resources
 
 * [Example Games](/SoftwareSyndicate/wiki/ExampleGames)
-* [API Reference](/SoftwareSyndicate/wiki/ExampleGames)
+* [API Reference](/SoftwareSyndicate/wiki/API)
 
 ***
 
