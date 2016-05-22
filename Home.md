@@ -1,5 +1,6 @@
 # Ludic.js 
 A small JavaScript library for Game Development
+Ludic uses [semantic versioning](http://semver.org). Latest in in (dev) branch
 
 ## Installing
 `jspm install Ludic=github:SoftwareSyndicate/Ludic@dev`
