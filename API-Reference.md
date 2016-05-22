@@ -4,8 +4,6 @@ Everything in Ludic is scoped under the `Ludic` namespace.
 
 Ludic uses [semantic versioning](http://semver.org). Latest in in (dev) branch
 
-Quick Ref:
-
 ####Core
 * [BaseApp](#BaseApp) - The Start of all Games
 * [ScreenManager](#ScreenManager) - Manages Screens
