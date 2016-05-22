@@ -2,7 +2,6 @@
 
 Everything in Ludic is scoped under the `Ludic` namespace.
 
-Ludic uses [semantic versioning](http://semver.org). Latest in in (dev) branch
 
 ####Core
 * [BaseApp](#BaseApp) - The Start of all Games
