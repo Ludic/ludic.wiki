@@ -7,7 +7,7 @@ A small JavaScript library for Game Development
 ## Resources
 
 * [Example Games](/SoftwareSyndicate/Ludic/wiki/ExampleGames)
-* [API Reference](/SoftwareSyndicate/Ludic/wiki/API)
+* [API Reference](/SoftwareSyndicate/Ludic/wiki/API-Reference)
 
 ***
 
