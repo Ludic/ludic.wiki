@@ -9,8 +9,18 @@ Everything in Ludic is scoped under the `Ludic` namespace.
 Entry points for all games, everything is an App.
 * [BaseApp.animate](BaseApp#animate) - request animation frames and calc delta time.
 * [BaseApp.run](BaseApp#run) - runs the animation.
+* [BaseApp.step](BaseApp#step) - steps the ScreenManager
+* [BaseApp.pause](BaseApp#pause) - stops animation cycle
 
-## [Ludic (extensions)](Extensions)
+#### [Camera](Camera)
+Controls viewport of the Canvas
+* [Camera.constructor](Camera#constructor) - inits
+* [Canvas.update](Camera#update) - updates camera position 
+
+#### [Canvas](Canvas)
+Configuration and Helpers for the Canvas
+* [Canvas.constructor](Canvas#constructor) - Sets canvas full screen, loads config, focuses canvas
+* [Canvas.setupFullscreen](Canvas#setUpFullscreen) - Requests full screen for canvas element
 
 #### [Box2d](Box2d)
 Better Docs found here [box2d](https://github.com/kripken/box2d.js/)
