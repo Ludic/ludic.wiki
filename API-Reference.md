@@ -22,5 +22,12 @@ Configuration and Helpers for the Canvas
 * [Canvas.constructor](Canvas#constructor) - Sets canvas full screen, loads config, focuses canvas
 * [Canvas.setupFullscreen](Canvas#setUpFullscreen) - Requests full screen for canvas element
 
+#### [ScreenManager](ScreenManager)
+Manages and steps Screens
+* [ScreenManager.step](ScreenManager#step) - steps current Screen, checks if Screen isFinished
+* [ScreenManager.addScreen](ScreenManager#addScreen) - pushes, or replaces a Screen on the stack
+
+
+## [Ludic (extensions)](Extensions)
 #### [Box2d](Box2d)
 Better Docs found here [box2d](https://github.com/kripken/box2d.js/)
