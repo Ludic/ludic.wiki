@@ -27,6 +27,11 @@ Manages and steps Screens
 * [ScreenManager.step](ScreenManager#step) - steps current Screen, checks if Screen isFinished
 * [ScreenManager.addScreen](ScreenManager#addScreen) - pushes, or replaces a Screen on the stack
 
+#### [Screen](Screen)
+Controls everything on the screen
+* [Screen.step](Screen#step) - Keeps state of the screen, checks if finished
+* [Screen.finish](Screen#finish) - Sets finished flag
+
 
 ## [Ludic (extensions)](Extensions)
 #### [Box2d](Box2d)
