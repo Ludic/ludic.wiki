@@ -1,7 +1,5 @@
 > [Wiki](Home) ▸ **API Reference**
 
-Everything in Ludic is scoped under the `Ludic` namespace.
-
 
 ## [Ludic (core)](Core)
 
