@@ -3,16 +3,6 @@
 Everything in Ludic is scoped under the `Ludic` namespace.
 
 
-####Core
-* [BaseApp](#BaseApp) - The Start of all Games
-* [ScreenManager](#ScreenManager) - Manages Screens
-* [Screen](#Screen) - Init and control everything on the screen
-* [Util](#Util) - Utilities for everything else
-
-
-#### Extensions
-* [Box2d](#Box2d) - The standard of 2d physics, now powered by [Emscripten](https://github.com/kripken/box2d.js/)
-
 ## [Ludic (core)](Core)
 
 #### [BaseApp](BaseApp)
