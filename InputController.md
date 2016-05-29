@@ -1,9 +1,9 @@
 The InputController is the main interface for receiving input events. Ludic attaches mouse and keyboard event listeners on the Canvas element to handle inputs. The InputController is created in the BaseApp constructor and set on the `Ludic` singleton object as `Ludic.input`.
 
 
-### The InputListener class
+### The InputEventListener class
 
-The `InputListener` class is an interface for adding callbacks to receive events from the `InputController`
+The `InputEventListener` class is an interface for adding callbacks to receive events from the `InputController`
 
 Its methods are used to abstract input handling to a smaller set of actions.
 
@@ -16,9 +16,9 @@ listener.home = function(){
 You can map any key(s) to the `home` action. 
 This also allows for the use of Gamepads via the [Gamepad API](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API)
 
-Full API reference at [InputListener](InputListener)
+Full API reference at [InputEventListener](InputEventListener)
 
-### Creating Input Listeners
+### Creating InputEventListeners
 
 To create a listener: 
 ```js
@@ -39,6 +39,15 @@ var listener = Ludic.input.newEventListener(keyConfig, this, true);
 The `keyConfig` is an object that maps KeyboardEvent keycodes to listener methods.
 ```js
 var keyConfig = {
-  '32': this.onSpaceDown // maps the spacebar to the function 'onSpaceDown'
+  '32': this.onSpaceDown, // maps the spacebar to the function 'onSpaceDown'
+  '32': 'home', // maps the spacebar to the input action 'home'
+  '32': { // maps the spacebar to either an action or a function, with additional options
+    method: 'home', // either the string of an event action, or a function (ie. this.onSpaceDown)
+    direction: 'down', // (optional) [ 'down'/'up'/'both' ] specifies which direction fires the event handler, keyup, keydown
+    shiftKey: true, // (optional) only fires the event if the shift key is down
+    altKey: true, // (optional) only fires the event if the alt key is down
+    ctrlKey: true, // (optional) only fires the event if the control key is down
+    binder: this // (optional) binds the method. top binder precedence, followed by binder passed to listener constructor, followed by the listener itself 
+  }
 }
 ```
