@@ -33,4 +33,10 @@ Controls everything on the screen
 
 ## [Ludic (extensions)](Extensions)
 #### [Box2d](Box2d)
+Originally written in C++ by Erin Catto, now compiled to JavaScript using [Emscripten](https://github.com/kripken/emscripten)
+
 Better Docs found here [box2d](https://github.com/kripken/box2d.js/)
+
+#### [EiN](EiN)
+Minimalistic Entity Component System
+[GitHub Repo](https://github.com/SoftwareSyndicate/EiN)
