@@ -40,13 +40,21 @@ The `keyConfig` is an object that maps KeyboardEvent keycodes to listener method
 ```js
 var keyConfig = {
   '32': this.onSpaceDown, // maps the spacebar to the function 'onSpaceDown'
+
   '32': 'home', // maps the spacebar to the input action 'home'
+
   '32': { // maps the spacebar to either an action or a function, with additional options
+
     method: 'home', // either the string of an event action, or a function (ie. this.onSpaceDown)
+
     direction: 'down', // (optional) [ 'down'/'up'/'both' ] specifies which direction fires the event handler, keyup, keydown
+
     shiftKey: true, // (optional) only fires the event if the shift key is down
+
     altKey: true, // (optional) only fires the event if the alt key is down
+
     ctrlKey: true, // (optional) only fires the event if the control key is down
+
     binder: this // (optional) binds the method. top binder precedence, followed by binder passed to listener constructor, followed by the listener itself 
   }
 }
