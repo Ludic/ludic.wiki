@@ -1,1 +1,1 @@
-Put example game stuff here. fucking Derek needs to write some of these bullshit docs.
+Put example game stuff here.
