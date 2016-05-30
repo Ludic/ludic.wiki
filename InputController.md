@@ -40,7 +40,7 @@ var keyConfig = {
     // (optional) binds the method. top binder precedence, followed by binder passed to listener constructor, followed by the listener itself 
     binder: this
   },
-  // shorthand for specifying direction without needing full object declaration
+  // shorthand for specifying direction without needing options object
   '32.down': 'home'
 }
 ```
