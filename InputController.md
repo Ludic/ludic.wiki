@@ -40,6 +40,21 @@ var keyConfig = {
     // (optional) binds the method. top binder precedence, followed by binder passed to listener constructor, followed by the listener itself 
     binder: this
   },
+  // array of options objects allow for handling multiple types of key events
+  '32': [
+    {
+      method: function(){
+        console.log('space bar with shift key');
+      },
+      shiftKey: true,
+    },
+    {
+      method: function(){
+        console.log('space bar without shift key');
+      },
+      shiftKey: false,
+    }
+  ],
   // shorthand for specifying direction without needing options object
   '32.down': 'home'
 }
