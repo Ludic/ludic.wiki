@@ -9,11 +9,10 @@ var listener = Ludic.input.newEventListener(keyConfig);
 Ludic.input.addEventListener(listener);
 ```
 
-The above can also be shortened to:
+Passing `true` as the last parameter automatically adds the listener to the InputController. So the above can be shortened to:
 ```js
 var listener = Ludic.input.newEventListener(keyConfig, true);
 ```
-Passing `true` as the last parameter auto adds the listener to the InputController
 There is an additional parameter that can be used. A `binder` object will be used as the `thisArg` when calling the listener callback methods.
 ```js
 var listener = Ludic.input.newEventListener(keyConfig, this, true);
