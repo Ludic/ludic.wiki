@@ -30,10 +30,9 @@ Controls everything on the screen
 * [Screen.step](Screen#step) - Keeps state of the screen, checks if finished
 * [Screen.finish](Screen#finish) - Sets finished flag
 
-#### [InputController](InputController)
+#### [InputController](API-InputController)
 Receive input events
-* [Creating InputEventListeners](InputController#creating-inputeventlisteners)
-* [The InputEventListener Class](InputController#the-inputeventlistener-class)
+
 
 
 
