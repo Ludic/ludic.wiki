@@ -50,15 +50,19 @@ var keyConfig = {
 
 The `InputEventListener` class is an interface for adding callbacks to receive events from the `InputController`
 
-Its methods are used to abstract input handling to a smaller set of actions.
+The actions on the `InputEventListener` class are modeled after a gamepad controller, particularly, a PlayStation Controller. Its done this way to abstract away the need to write input handlers for both a keyboard and a gamepad. If you think about the gamepad as the main interface for interaction between a user and the game, then map keys to those already existing actions, you've simplified your handling source code. If you do not wish to support gamepads, it is still possible to map keys to any function you wish using the `keyConfig` mapping API above.
+
 
 For Example: 
 ```js
-listener.home = function(){
-  console.log('on home');
-}
-```
-You can map any key(s) to the `home` action. 
-This also allows for the use of Gamepads via the [Gamepad API](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API)
+var keyConfig = {
+  '32': 'cross'
+};
+var listener = Ludic.input.newEventListener(keyConfig, this, true);
 
-Full API reference at [InputEventListener](InputEventListener)
+listener.cross = this.jump();
+```
+In the above example, we map the spacebar (keycode 32), to the `cross` action, which executes the player jump function. You can map any key(s) to the `cross` action. 
+Information on the Gamepad API can be found [here](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API)
+
+
