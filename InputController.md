@@ -1,23 +1,6 @@
 The InputController is the main interface for receiving input events. Ludic attaches mouse and keyboard event listeners on the Canvas element to handle inputs. The InputController is created in the BaseApp constructor and set on the `Ludic` singleton object as `Ludic.input`.
 
 
-### The InputEventListener class
-
-The `InputEventListener` class is an interface for adding callbacks to receive events from the `InputController`
-
-Its methods are used to abstract input handling to a smaller set of actions.
-
-For Example: 
-```js
-listener.home = function(){
-  console.log('on home');
-}
-```
-You can map any key(s) to the `home` action. 
-This also allows for the use of Gamepads via the [Gamepad API](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API)
-
-Full API reference at [InputEventListener](InputEventListener)
-
 ### Creating InputEventListeners
 
 To create a listener: 
@@ -57,6 +40,26 @@ var keyConfig = {
     ctrlKey: true,
     // (optional) binds the method. top binder precedence, followed by binder passed to listener constructor, followed by the listener itself 
     binder: this
-  }
+  },
+  // shorthand for specifying direction without needing full object declaration
+  '32.down': 'home'
 }
 ```
+
+
+### The InputEventListener class
+
+The `InputEventListener` class is an interface for adding callbacks to receive events from the `InputController`
+
+Its methods are used to abstract input handling to a smaller set of actions.
+
+For Example: 
+```js
+listener.home = function(){
+  console.log('on home');
+}
+```
+You can map any key(s) to the `home` action. 
+This also allows for the use of Gamepads via the [Gamepad API](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API)
+
+Full API reference at [InputEventListener](InputEventListener)
