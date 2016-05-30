@@ -1,4 +1,4 @@
-#### [InputController](API-Guide/InputController)
+#### [InputController](Guide-InputController)
 Receive input events
-* [Creating InputEventListeners](API-Guide/InputController#creating-inputeventlisteners)
-* [The InputEventListener Class](API-Guide/InputController#the-inputeventlistener-class)
+* [Creating InputEventListeners](Guide-InputController#creating-inputeventlisteners)
+* [The InputEventListener Class](Guide-InputController#the-inputeventlistener-class)
