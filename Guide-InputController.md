@@ -37,6 +37,8 @@ var keyConfig = {
     altKey: true,
     // (optional) only fires the event if the control key is down
     ctrlKey: true,
+    // (optional) only fires (each) the event once
+    once: true,
     // (optional) binds the method. top binder precedence, followed by binder passed to listener constructor, followed by the listener itself 
     binder: this
   },
